@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Uploads (local dev)
+public/uploads/
+
+# OS / IDE
+.DS_Store
+*.log
+
+# Prisma
+prisma/migrations/**/migration_lock.toml
+
+# Playwright
+playwright-report/
+test-results/
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
